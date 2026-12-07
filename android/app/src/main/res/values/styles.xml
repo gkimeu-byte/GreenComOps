@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Brand-coloured splash while the Control Centre opens -->
+    <style name="Theme.Launcher" parent="@android:style/Theme.DeviceDefault.NoActionBar">
+        <item name="android:windowBackground">@drawable/splash</item>
+        <item name="android:statusBarColor">#FF0B1F15</item>
+        <item name="android:navigationBarColor">#FF0B1F15</item>
+        <item name="android:windowAnimationStyle">@null</item>
+    </style>
+</resources>

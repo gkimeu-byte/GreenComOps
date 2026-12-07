@@ -1,0 +1,58 @@
+plugins {
+    id 'com.android.application'
+}
+
+// Signing secrets live outside the build file (keystore/keystore.properties). Back that folder up.
+def keystoreProps = new Properties()
+def keystoreFile = rootProject.file('keystore/keystore.properties')
+if (keystoreFile.exists()) keystoreFile.withInputStream { keystoreProps.load(it) }
+
+// The live web address of the Control Centre, set by tools/build-apk.ps1 (-PgcHost=... -PgcBase=/).
+def gcHost = project.findProperty('gcHost') ?: 'ops.greencom.co.ke'
+def gcBase = project.findProperty('gcBase') ?: '/'
+
+android {
+    namespace 'ke.co.greencom.ops'
+    compileSdk 35
+
+    buildFeatures {
+        resValues true
+    }
+
+    defaultConfig {
+        applicationId 'ke.co.greencom.ops'
+        minSdk 23
+        targetSdk 35
+        versionCode((project.findProperty('gcVersionCode') ?: '1') as int)
+        versionName(project.findProperty('gcVersionName') ?: '1.0')
+        manifestPlaceholders = [gcHost: gcHost, gcBase: gcBase]
+        resValue 'string', 'gc_host', gcHost
+        resValue 'string', 'gc_base', gcBase
+        resValue 'string', 'start_url', "https://${gcHost}${gcBase}app/?source=android-app"
+    }
+
+    signingConfigs {
+        release {
+            storeFile file(keystoreProps['storeFile'])
+            storePassword keystoreProps['storePassword']
+            keyAlias keystoreProps['keyAlias']
+            keyPassword keystoreProps['keyPassword']
+        }
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            signingConfig signingConfigs.release
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
+
+dependencies {
+    implementation 'androidx.browser:browser:1.4.0'
+}

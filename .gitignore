@@ -1,0 +1,17 @@
+# Android build output / local config
+android/.gradle/
+android/**/build/
+android/local.properties
+android/test-builds/
+*.apk
+*.aab
+
+# Signing keys and passwords - never commit
+android/keystore/
+*.jks
+*.keystore
+
+# Local data
+tools/local.sqlite
+tools/export/
+*.sqlite

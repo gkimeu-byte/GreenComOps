@@ -1,0 +1,2569 @@
+{
+    "generated": "2026-12-06T09:36:10+00:00",
+    "source": "claude.ai Control Centre export",
+    "users": [
+        {
+            "email": "twambua@greencom.co.ke",
+            "name": "Tobias Wambua (Marketing Manager)",
+            "role": "Marketing Manager",
+            "level": 1,
+            "sysadmin": 0
+        },
+        {
+            "email": "geoffrey@greencom.co.ke",
+            "name": "Geoffery Mwanthi (Director)",
+            "role": "Director",
+            "level": 2,
+            "sysadmin": 0
+        },
+        {
+            "email": "gkimeu@greencom.co.ke",
+            "name": "George (Bid Manager)",
+            "role": "Bid Manager",
+            "level": 0,
+            "sysadmin": 1
+        }
+    ],
+    "docs": [
+        {
+            "c": "config",
+            "id": "main",
+            "data": {
+                "feeCapPct": 0.005,
+                "feeCategories": [
+                    {
+                        "limit": 5000,
+                        "name": "Transport & fuel (local)"
+                    },
+                    {
+                        "limit": 60000,
+                        "name": "Travel & accommodation (upcountry/regional)"
+                    },
+                    {
+                        "limit": 2000,
+                        "name": "Airtime & data"
+                    },
+                    {
+                        "limit": 15000,
+                        "name": "Printing, collateral & proposal binding"
+                    },
+                    {
+                        "limit": 60000,
+                        "name": "Demo / proof-of-concept / workshop hosting"
+                    },
+                    {
+                        "limit": 10000,
+                        "name": "Meals & modest refreshments (business)"
+                    },
+                    {
+                        "limit": 50000,
+                        "name": "Tender documents & bid fees"
+                    },
+                    {
+                        "limit": 5000,
+                        "name": "Other (justify in description)"
+                    }
+                ],
+                "feeL1Max": 20000,
+                "feeL2Max": 100000,
+                "geoRadius": 150,
+                "goThreshold": 70,
+                "hospLimit": 2000,
+                "minChars": 120,
+                "minDwell": 20,
+                "reportEnd": "2026-12-31",
+                "reportStart": "2026-11-01",
+                "retireDays": 7,
+                "reviewThreshold": 50,
+                "standstillDays": 14,
+                "tier1Min": 20000000,
+                "tier2Min": 5000000,
+                "vatRate": 0.16
+            }
+        },
+        {
+            "c": "deals",
+            "id": "D-001",
+            "data": {
+                "awardDate": "2026-10-01",
+                "closedOut": false,
+                "contractNo": "SAMPLE/KLRC/ERP/001",
+                "costs": {
+                    "bid": 150000,
+                    "brokerageFixed": "",
+                    "brokeragePct": 0.03,
+                    "delivery": 3000000,
+                    "hardware": 1500000,
+                    "licence": 5200000,
+                    "other": 100000,
+                    "otherNote": "SAMPLE – data migration tooling",
+                    "security": 120000
+                },
+                "dirApprovedAt": "2026-11-01",
+                "dirApprovedBy": "SAMPLE – Director",
+                "end": "2027-04-30",
+                "lpo": "",
+                "mdApprovedAt": "2026-11-01",
+                "mdApprovedBy": "SAMPLE – MD/CEO",
+                "rateOverride": "",
+                "sample": true,
+                "signatory": "Geoffery Mwanthi (Director)",
+                "signedDate": "2026-10-20",
+                "signedLink": "SAMPLE – no file",
+                "splits": [
+                    {
+                        "name": "Tobias Wambua (Marketing Manager)",
+                        "share": 0.6
+                    },
+                    {
+                        "name": "Geoffery Mwanthi (Director)",
+                        "share": 0.25
+                    },
+                    {
+                        "name": "George (Bid Manager)",
+                        "share": 0.15
+                    }
+                ],
+                "start": "2026-11-01",
+                "tender": "T-015",
+                "value": 20000000,
+                "vat": "Inclusive"
+            }
+        },
+        {
+            "c": "fees",
+            "id": "FR-0001",
+            "data": {
+                "amount": 4500,
+                "category": "Transport & fuel (local)",
+                "date": "2026-11-03",
+                "declaration": true,
+                "finance": "Approved",
+                "l1": "Approved",
+                "l2": "",
+                "l3": "",
+                "paid": 4500,
+                "perOfficer": 0,
+                "publicOfficer": false,
+                "purpose": "SAMPLE – Fuel for KLRC client visits, linked to M-0001",
+                "recoverable": true,
+                "ref": "FR-0001",
+                "retired": 4500,
+                "sample": true,
+                "staff": "George (Bid Manager)",
+                "tender": "T-015"
+            }
+        },
+        {
+            "c": "fees",
+            "id": "FR-0002",
+            "data": {
+                "amount": 35000,
+                "category": "Demo / proof-of-concept / workshop hosting",
+                "date": "2026-11-20",
+                "declaration": true,
+                "finance": "",
+                "l1": "",
+                "l2": "Approved",
+                "l3": "",
+                "paid": 0,
+                "perOfficer": 0,
+                "publicOfficer": false,
+                "purpose": "SAMPLE – ERP demo for KLRC ICT & finance teams",
+                "recoverable": true,
+                "ref": "FR-0002",
+                "retired": 0,
+                "sample": true,
+                "staff": "Tobias Wambua (Marketing Manager)",
+                "tender": "T-015"
+            }
+        },
+        {
+            "c": "fees",
+            "id": "FR-0003",
+            "data": {
+                "amount": 13000,
+                "category": "Meals & modest refreshments (business)",
+                "date": "2026-12-01",
+                "declaration": true,
+                "finance": "",
+                "l1": "",
+                "l2": "",
+                "l3": "",
+                "paid": 0,
+                "perOfficer": 6500,
+                "publicOfficer": true,
+                "purpose": "SAMPLE – lunch for client officers (blocked demo)",
+                "recoverable": true,
+                "ref": "FR-0003",
+                "retired": 0,
+                "sample": true,
+                "staff": "George (Bid Manager)",
+                "tender": "T-007"
+            }
+        },
+        {
+            "c": "invoices",
+            "id": "I-SAMPLE1",
+            "data": {
+                "amount": 10000000,
+                "bankRef": "SAMPLE-BANK-REF",
+                "date": "2026-10-25",
+                "deal": "D-001",
+                "due": "2026-11-24",
+                "milestone": "SAMPLE – 50% on contract signing",
+                "no": "SAMPLE-INV-001",
+                "receiptDate": "2026-11-15",
+                "received": 10000000,
+                "wht": 0
+            }
+        },
+        {
+            "c": "meetings",
+            "id": "M-0001",
+            "data": {
+                "ceoName": "",
+                "ceoNotes": "",
+                "ceoPresent": false,
+                "checkIn": "2026-11-04T09:41",
+                "checkOut": "2026-11-04T10:52",
+                "contact": "Lucy Mutua",
+                "date": "2026-11-04",
+                "decisions": "Share references and BoQ within 5 days",
+                "designation": "Procurement",
+                "distIn": 71,
+                "distOut": 16,
+                "evidence": "Signed attendance sheet",
+                "evidenceRef": "ATT-0001",
+                "execPresent": "",
+                "followUp": "2026-11-13",
+                "minutes": "Met procurement officer; walked through draft ERP TORs, modules in scope (finance, procurement, HR), budget approval timeline and evaluation approach. Agreed to share reference sites and a draft BoQ.",
+                "nextStep": "Send references + BoQ",
+                "purpose": "SAMPLE – discovery meeting on ERP TORs",
+                "ref": "M-0001",
+                "review": "Approved",
+                "reviewer": "Geoffery Mwanthi (Director)",
+                "sample": true,
+                "source": "App GPS",
+                "staff": "Tobias Wambua (Marketing Manager)",
+                "tender": "T-015",
+                "type": "Physical visit"
+            }
+        },
+        {
+            "c": "meetings",
+            "id": "M-0002",
+            "data": {
+                "ceoName": "SAMPLE – Commission Secretary/CEO",
+                "ceoNotes": "Client CEO supports an ERP replacement this FY, wants a 6-month go-live, asked for a fixed-price implementation quote. Green Com Director committed to a written proposal within one week.",
+                "ceoPresent": true,
+                "checkIn": "2026-11-25T14:03",
+                "checkOut": "2026-11-25T15:20",
+                "contact": "Lucy Mutua",
+                "date": "2026-11-25",
+                "decisions": "Written proposal in 7 days",
+                "designation": "Procurement",
+                "distIn": 24,
+                "distOut": 7,
+                "evidence": "Client stamp / official letter",
+                "evidenceRef": "LTR-0004",
+                "execPresent": "Geoffery Mwanthi (Director)",
+                "followUp": "2026-12-02",
+                "minutes": "Presented ERP value proposition to Commission leadership with Director. Client CEO asked about local support, implementation timeline and licensing model. Procurement to publish request for quotation after budget confirmation.",
+                "nextStep": "Submit proposal",
+                "purpose": "SAMPLE – executive meeting with client CEO",
+                "ref": "M-0002",
+                "review": "Approved",
+                "reviewer": "George (Bid Manager)",
+                "sample": true,
+                "source": "App GPS",
+                "staff": "Tobias Wambua (Marketing Manager)",
+                "tender": "T-015",
+                "type": "Physical visit"
+            }
+        },
+        {
+            "c": "meetings",
+            "id": "M-0003",
+            "data": {
+                "ceoName": "",
+                "ceoNotes": "",
+                "ceoPresent": false,
+                "checkIn": "2026-12-02T09:12",
+                "checkOut": "2026-12-02T10:05",
+                "contact": "Lucy Mutua",
+                "date": "2026-12-02",
+                "decisions": "Clarification letter within 3 days",
+                "designation": "Procurement",
+                "distIn": 41,
+                "distOut": 12,
+                "evidence": "Signed attendance sheet",
+                "evidenceRef": "ATT-0007",
+                "execPresent": "",
+                "followUp": "2026-12-05",
+                "minutes": "Handed over signed technical and financial proposal. Procurement confirmed receipt and requested clarification on support SLAs and data migration approach; to be answered in writing.",
+                "nextStep": "Send SLA clarification",
+                "purpose": "SAMPLE – proposal hand-over and clarifications",
+                "ref": "M-0003",
+                "review": "Approved",
+                "reviewer": "George (Bid Manager)",
+                "sample": true,
+                "source": "App GPS",
+                "staff": "Tobias Wambua (Marketing Manager)",
+                "tender": "T-015",
+                "type": "Physical visit"
+            }
+        },
+        {
+            "c": "meetings",
+            "id": "M-0004",
+            "data": {
+                "ceoName": "",
+                "ceoNotes": "",
+                "ceoPresent": false,
+                "checkIn": "2026-12-03T11:00",
+                "checkOut": "2026-12-03T11:50",
+                "contact": "Victor",
+                "date": "2026-12-03",
+                "decisions": "",
+                "designation": "ICT Officer",
+                "distIn": 2254,
+                "distOut": 2269,
+                "evidence": "None",
+                "evidenceRef": "",
+                "execPresent": "",
+                "followUp": "2026-12-10",
+                "minutes": "Discussed budget status with ICT officer.",
+                "nextStep": "Call again",
+                "purpose": "SAMPLE – follow-up on ERP budget approval (location mismatch demo)",
+                "ref": "M-0004",
+                "review": "Rejected",
+                "reviewer": "Geoffery Mwanthi (Director)",
+                "sample": true,
+                "source": "App GPS",
+                "staff": "Tobias Wambua (Marketing Manager)",
+                "tender": "T-023",
+                "type": "Physical visit"
+            }
+        },
+        {
+            "c": "meetings",
+            "id": "M-0005",
+            "data": {
+                "ceoName": "",
+                "ceoNotes": "",
+                "ceoPresent": false,
+                "checkIn": "2026-12-04T10:00",
+                "checkOut": "2026-12-04T10:45",
+                "contact": "Mike Kimotho",
+                "date": "2026-12-04",
+                "decisions": "Provide references",
+                "designation": "Finance Director",
+                "distIn": null,
+                "distOut": null,
+                "evidence": "Business card + email confirmation",
+                "evidenceRef": "EML-0011",
+                "execPresent": "",
+                "followUp": "2026-12-09",
+                "minutes": "Discussed asset management tender timelines and ERP linkage with the Finance Director; he asked for a reference from a similar water utility.",
+                "nextStep": "Send references",
+                "purpose": "SAMPLE – site not geo-coded demo",
+                "ref": "M-0005",
+                "review": "Pending",
+                "reviewer": "",
+                "sample": true,
+                "source": "App GPS",
+                "staff": "George (Bid Manager)",
+                "tender": "T-007",
+                "type": "Physical visit"
+            }
+        },
+        {
+            "c": "secure",
+            "id": "commission",
+            "data": {
+                "bidCommBM": 0.01,
+                "bidCommBase": "Contract value ex-VAT",
+                "bidCommJA": 0.0035,
+                "bidCommSA": 0.0035,
+                "commCap": 0,
+                "commRate": 0.1,
+                "minMarginPct": 0.1,
+                "minVerified": 3,
+                "retentionPct": 0.2,
+                "whtComm": 0.05
+            }
+        },
+        {
+            "c": "tenders",
+            "id": "T-001",
+            "data": {
+                "budget": 93500000,
+                "code": "T-001",
+                "institution": "STATE DEPARTMENT FOR ICT AND DIGITAL ECONOMY",
+                "lead": "Geoffery Mwanthi (Director)",
+                "lobbyStage": "",
+                "project": "Procurement Of Integrated It Audit Management System",
+                "status": ""
+            }
+        },
+        {
+            "c": "tenders",
+            "id": "T-002",
+            "data": {
+                "budget": 65108628.48,
+                "code": "T-002",
+                "institution": "East African Development Bank (EADB)",
+                "lead": "Geoffery Mwanthi (Director)",
+                "lobbyStage": "Proposal / EOI Submitted",
+                "project": "ERP",
+                "status": "In Progress"
+            }
+        },
+        {
+            "c": "tenders",
+            "id": "T-003",
+            "data": {
+                "budget": 55627952,
+                "code": "T-003",
+                "institution": "National Police Service Commission",
+                "lead": "Tobias Wambua (Marketing Manager)",
+                "lobbyStage": "",
+                "project": "Application Server Software",
+                "status": ""
+            }
+        },
+        {
+            "c": "tenders",
+            "id": "T-004",
+            "data": {
+                "budget": 40000000,
+                "code": "T-004",
+                "institution": "Nairobi International Financial Centre Authority",
+                "lead": "Geoffery Mwanthi (Director)",
+                "lobbyStage": "Negotiation",
+                "project": "Enterprise Resource Planning ERP Software",
+                "status": "In Progress"
+            }
+        },
+        {
+            "c": "tenders",
+            "id": "T-005",
+            "data": {
+                "budget": 40000000,
+                "code": "T-005",
+                "institution": "Sports Fund",
+                "lead": "Tobias Wambua (Marketing Manager)",
+                "lobbyStage": "Initial Contact Made",
+                "project": "ERP Business Central Licenses",
+                "status": "In Progress"
+            }
+        },
+        {
+            "c": "tenders",
+            "id": "T-006",
+            "data": {
+                "budget": 36800000,
+                "code": "T-006",
+                "institution": "State Department for Public Investment & Asset Management",
+                "lead": "Geoffery Mwanthi (Director)",
+                "lobbyStage": "",
+                "project": "Data Base Management System Software",
+                "status": ""
+            }
+        },
+        {
+            "c": "tenders",
+            "id": "T-007",
+            "data": {
+                "budget": 30000000,
+                "code": "T-007",
+                "institution": "Athi Water Works Development Agency",
+                "lead": "Geoffery Mwanthi (Director)",
+                "lobbyStage": "Initial Contact Made",
+                "project": "Enterprise Resource Planning ERP Software",
+                "status": "In Progress"
+            }
+        },
+        {
+            "c": "tenders",
+            "id": "T-008",
+            "data": {
+                "budget": 28500000,
+                "code": "T-008",
+                "institution": "Executive Office of the President",
+                "lead": "Geoffery Mwanthi (Director)",
+                "lobbyStage": "",
+                "project": "Enterprise Resource Management System (ERP)",
+                "status": ""
+            }
+        },
+        {
+            "c": "tenders",
+            "id": "T-009",
+            "data": {
+                "budget": 25308290.6,
+                "code": "T-009",
+                "institution": "Eswatini Nazarene Health Institutions (ENHI)",
+                "lead": "Tobias Wambua (Marketing Manager)",
+                "lobbyStage": "",
+                "project": "ERP",
+                "status": ""
+            }
+        },
+        {
+            "c": "tenders",
+            "id": "T-010",
+            "data": {
+                "budget": 24000000,
+                "code": "T-010",
+                "institution": "Kirinyaga University",
+                "lead": "Tobias Wambua (Marketing Manager)",
+                "lobbyStage": "",
+                "project": "Multi-Media Educational Software",
+                "status": ""
+            }
+        },
+        {
+            "c": "tenders",
+            "id": "T-011",
+            "data": {
+                "budget": 23500000,
+                "code": "T-011",
+                "institution": "Kenya Sugar Board",
+                "lead": "Geoffery Mwanthi (Director)",
+                "lobbyStage": "Tender Lost",
+                "project": "Enterprise Resource Planning ERP Software",
+                "status": "On Hold"
+            }
+        },
+        {
+            "c": "tenders",
+            "id": "T-012",
+            "data": {
+                "budget": 22000000,
+                "code": "T-012",
+                "institution": "Murang'a County Assembly",
+                "lead": "Tobias Wambua (Marketing Manager)",
+                "lobbyStage": "",
+                "project": "Network Operating System Enhancement Software",
+                "status": ""
+            }
+        },
+        {
+            "c": "tenders",
+            "id": "T-013",
+            "data": {
+                "budget": 20000000,
+                "code": "T-013",
+                "institution": "Tom Mboya University",
+                "lead": "Tobias Wambua (Marketing Manager)",
+                "lobbyStage": "",
+                "project": "Library Software",
+                "status": ""
+            }
+        },
+        {
+            "c": "tenders",
+            "id": "T-014",
+            "data": {
+                "budget": 20000000,
+                "code": "T-014",
+                "institution": "NSSF Staff Pension Scheme",
+                "lead": "Geoffery Mwanthi (Director)",
+                "lobbyStage": "",
+                "project": "ERP",
+                "status": ""
+            }
+        },
+        {
+            "c": "tenders",
+            "id": "T-015",
+            "data": {
+                "budget": 20000000,
+                "code": "T-015",
+                "institution": "KENYA LAW REFORM COMMISSION",
+                "lead": "Tobias Wambua (Marketing Manager)",
+                "lobbyStage": "Meeting Held",
+                "project": "ERP",
+                "status": "In Progress"
+            }
+        },
+        {
+            "c": "tenders",
+            "id": "T-016",
+            "data": {
+                "budget": 18911150,
+                "code": "T-016",
+                "institution": "Financial Inclusion Fund",
+                "lead": "Tobias Wambua (Marketing Manager)",
+                "lobbyStage": "",
+                "project": "Office Suite Software",
+                "status": ""
+            }
+        },
+        {
+            "c": "tenders",
+            "id": "T-017",
+            "data": {
+                "budget": 18911150,
+                "code": "T-017",
+                "institution": "FINANCIAL INCLUSION FUND",
+                "lead": "",
+                "lobbyStage": "",
+                "project": "Loan Management System",
+                "status": ""
+            }
+        },
+        {
+            "c": "tenders",
+            "id": "T-018",
+            "data": {
+                "budget": 18840531,
+                "code": "T-018",
+                "institution": "HELB",
+                "lead": "Geoffery Mwanthi (Director)",
+                "lobbyStage": "",
+                "project": "EDMS",
+                "status": ""
+            }
+        },
+        {
+            "c": "tenders",
+            "id": "T-019",
+            "data": {
+                "budget": 17060000,
+                "code": "T-019",
+                "institution": "State Department for Public Service and Human Capital Development",
+                "lead": "Geoffery Mwanthi (Director)",
+                "lobbyStage": "",
+                "project": "License Management Software",
+                "status": ""
+            }
+        },
+        {
+            "c": "tenders",
+            "id": "T-020",
+            "data": {
+                "budget": 15520000,
+                "code": "T-020",
+                "institution": "State Department for Transport",
+                "lead": "Geoffery Mwanthi (Director)",
+                "lobbyStage": "",
+                "project": "Procedure Management Software",
+                "status": ""
+            }
+        },
+        {
+            "c": "tenders",
+            "id": "T-021",
+            "data": {
+                "budget": 15000000,
+                "code": "T-021",
+                "institution": "National Transport and Safety Authority",
+                "lead": "Geoffery Mwanthi (Director)",
+                "lobbyStage": "",
+                "project": "Supply, Installation and Delivery Enterprise Risk Management",
+                "status": ""
+            }
+        },
+        {
+            "c": "tenders",
+            "id": "T-022",
+            "data": {
+                "budget": 15000000,
+                "code": "T-022",
+                "institution": "Communications Authority of Kenya",
+                "lead": "Geoffery Mwanthi (Director)",
+                "lobbyStage": "",
+                "project": "Enterprise Backup System",
+                "status": ""
+            }
+        },
+        {
+            "c": "tenders",
+            "id": "T-023",
+            "data": {
+                "budget": 15000000,
+                "code": "T-023",
+                "institution": "KENYA NATIONAL SHIPPING LINE",
+                "lead": "Tobias Wambua (Marketing Manager)",
+                "lobbyStage": "Meeting Held",
+                "project": "ERP",
+                "status": "In Progress"
+            }
+        },
+        {
+            "c": "tenders",
+            "id": "T-024",
+            "data": {
+                "budget": 10250000,
+                "code": "T-024",
+                "institution": "Office of the Auditor-General",
+                "lead": "Tobias Wambua (Marketing Manager)",
+                "lobbyStage": "Initial Contact Made",
+                "project": "Document Management Software",
+                "status": "In Progress"
+            }
+        },
+        {
+            "c": "tenders",
+            "id": "T-025",
+            "data": {
+                "budget": 10000000,
+                "code": "T-025",
+                "institution": "KENYA NATIONAL HIGHWAY AUTHORITY",
+                "lead": "Tobias Wambua (Marketing Manager)",
+                "lobbyStage": "",
+                "project": "EDMS",
+                "status": ""
+            }
+        },
+        {
+            "c": "tenders",
+            "id": "T-026",
+            "data": {
+                "budget": 10000000,
+                "code": "T-026",
+                "institution": "Kenya Institute of Supplies Examination Board",
+                "lead": "Tobias Wambua (Marketing Manager)",
+                "lobbyStage": "",
+                "project": "Enterprise Resource Planning ERP Software",
+                "status": ""
+            }
+        },
+        {
+            "c": "tenders",
+            "id": "T-027",
+            "data": {
+                "budget": 10000000,
+                "code": "T-027",
+                "institution": "The National Treasury",
+                "lead": "Geoffery Mwanthi (Director)",
+                "lobbyStage": "",
+                "project": "Transaction Server Software",
+                "status": ""
+            }
+        },
+        {
+            "c": "tenders",
+            "id": "T-028",
+            "data": {
+                "budget": 10000000,
+                "code": "T-028",
+                "institution": "State Department for Mining",
+                "lead": "Tobias Wambua (Marketing Manager)",
+                "lobbyStage": "",
+                "project": "Configuration Management Software",
+                "status": ""
+            }
+        },
+        {
+            "c": "tenders",
+            "id": "T-029",
+            "data": {
+                "budget": 10000000,
+                "code": "T-029",
+                "institution": "Kenya Institute of Supplies Examination Board",
+                "lead": "Tobias Wambua (Marketing Manager)",
+                "lobbyStage": "",
+                "project": "Enterprise Resource Planning ERP Software",
+                "status": ""
+            }
+        },
+        {
+            "c": "tenders",
+            "id": "T-030",
+            "data": {
+                "budget": 10000000,
+                "code": "T-030",
+                "institution": "PPRA",
+                "lead": "Geoffery Mwanthi (Director)",
+                "lobbyStage": "",
+                "project": "ERP Support",
+                "status": ""
+            }
+        },
+        {
+            "c": "tenders",
+            "id": "T-031",
+            "data": {
+                "budget": 9500000,
+                "code": "T-031",
+                "institution": "National Defence University-Kenya",
+                "lead": "Tobias Wambua (Marketing Manager)",
+                "lobbyStage": "",
+                "project": "Library Software",
+                "status": ""
+            }
+        },
+        {
+            "c": "tenders",
+            "id": "T-032",
+            "data": {
+                "budget": 9400000,
+                "code": "T-032",
+                "institution": "Madison Group Limited",
+                "lead": "Joint / Team Effort",
+                "lobbyStage": "Negotiation",
+                "project": "HRMS",
+                "status": "In Progress"
+            }
+        },
+        {
+            "c": "tenders",
+            "id": "T-033",
+            "data": {
+                "budget": 9000000,
+                "code": "T-033",
+                "institution": "Salaries and Remuneration Commission",
+                "lead": "Tobias Wambua (Marketing Manager)",
+                "lobbyStage": "",
+                "project": "Expert System Software",
+                "status": ""
+            }
+        },
+        {
+            "c": "tenders",
+            "id": "T-034",
+            "data": {
+                "budget": 8400000,
+                "code": "T-034",
+                "institution": "AGC TENWEK HOSPITAL",
+                "lead": "Tobias Wambua (Marketing Manager)",
+                "lobbyStage": "Proposal / EOI Submitted",
+                "project": "ERP UPGRADE",
+                "status": "In Progress"
+            }
+        },
+        {
+            "c": "tenders",
+            "id": "T-035",
+            "data": {
+                "budget": 8000000,
+                "code": "T-035",
+                "institution": "Kitale National Polytechnic",
+                "lead": "Tobias Wambua (Marketing Manager)",
+                "lobbyStage": "",
+                "project": "Audit Software",
+                "status": ""
+            }
+        },
+        {
+            "c": "tenders",
+            "id": "T-036",
+            "data": {
+                "budget": 8000000,
+                "code": "T-036",
+                "institution": "Kenya Civil Aviation Authority",
+                "lead": "Geoffery Mwanthi (Director)",
+                "lobbyStage": "Initial Contact Made",
+                "project": "Enterprise Resource Management System (ERP)",
+                "status": "In Progress"
+            }
+        },
+        {
+            "c": "tenders",
+            "id": "T-037",
+            "data": {
+                "budget": 7665280,
+                "code": "T-037",
+                "institution": "Africa Minigrid Developers Association (AMDA)",
+                "lead": "Tobias Wambua (Marketing Manager)",
+                "lobbyStage": "",
+                "project": "ERP Business Central Licenses",
+                "status": ""
+            }
+        },
+        {
+            "c": "tenders",
+            "id": "T-038",
+            "data": {
+                "budget": 7000000,
+                "code": "T-038",
+                "institution": "Intergovernmental Relations Technical Committee",
+                "lead": "Tobias Wambua (Marketing Manager)",
+                "lobbyStage": "",
+                "project": "Enterprise Resource Planning ERP Software",
+                "status": ""
+            }
+        },
+        {
+            "c": "tenders",
+            "id": "T-039",
+            "data": {
+                "budget": 7000000,
+                "code": "T-039",
+                "institution": "Anti-Doping Agency of Kenya",
+                "lead": "Tobias Wambua (Marketing Manager)",
+                "lobbyStage": "Initial Contact Made",
+                "project": "Upgrade and 35 Licence Subscription for the Enterprise Resource Planner (ERP) - ICT EAP",
+                "status": "In Progress"
+            }
+        },
+        {
+            "c": "tenders",
+            "id": "T-040",
+            "data": {
+                "budget": 7000000,
+                "code": "T-040",
+                "institution": "Kenya Academy of Sports",
+                "lead": "Tobias Wambua (Marketing Manager)",
+                "lobbyStage": "Proposal / EOI Submitted",
+                "project": "Enterprise Resource Management System (ERP)",
+                "status": "In Progress"
+            }
+        },
+        {
+            "c": "tenders",
+            "id": "T-041",
+            "data": {
+                "budget": 7000000,
+                "code": "T-041",
+                "institution": "Kenya Space Agency",
+                "lead": "Tobias Wambua (Marketing Manager)",
+                "lobbyStage": "Meeting Held",
+                "project": "Audit Software",
+                "status": "In Progress"
+            }
+        },
+        {
+            "c": "tenders",
+            "id": "T-042",
+            "data": {
+                "budget": 6600000,
+                "code": "T-042",
+                "institution": "Kenya Plant Health Inspectorate Services",
+                "lead": "Tobias Wambua (Marketing Manager)",
+                "lobbyStage": "",
+                "project": "Enterprise Resource Planning ERP Software",
+                "status": ""
+            }
+        },
+        {
+            "c": "tenders",
+            "id": "T-043",
+            "data": {
+                "budget": 6454200,
+                "code": "T-043",
+                "institution": "Alupe University",
+                "lead": "Tobias Wambua (Marketing Manager)",
+                "lobbyStage": "",
+                "project": "Enterprise System Management Software",
+                "status": ""
+            }
+        },
+        {
+            "c": "tenders",
+            "id": "T-044",
+            "data": {
+                "budget": 6000000,
+                "code": "T-044",
+                "institution": "NATIONAL IRRIGATION AUTHORITY",
+                "lead": "Tobias Wambua (Marketing Manager)",
+                "lobbyStage": "",
+                "project": "Project management software",
+                "status": ""
+            }
+        },
+        {
+            "c": "tenders",
+            "id": "T-045",
+            "data": {
+                "budget": 5746109,
+                "code": "T-045",
+                "institution": "Ethics and Anti-Corruption Commission",
+                "lead": "Tobias Wambua (Marketing Manager)",
+                "lobbyStage": "",
+                "project": "License Management Software",
+                "status": ""
+            }
+        },
+        {
+            "c": "tenders",
+            "id": "T-046",
+            "data": {
+                "budget": 5447800,
+                "code": "T-046",
+                "institution": "National Industrial Training Authority",
+                "lead": "Geoffery Mwanthi (Director)",
+                "lobbyStage": "",
+                "project": "Office Suite Software",
+                "status": ""
+            }
+        },
+        {
+            "c": "tenders",
+            "id": "T-047",
+            "data": {
+                "budget": 5000000,
+                "code": "T-047",
+                "institution": "Thika Water and Sewerage Company Ltd",
+                "lead": "Tobias Wambua (Marketing Manager)",
+                "lobbyStage": "",
+                "project": "Audit Software",
+                "status": ""
+            }
+        },
+        {
+            "c": "tenders",
+            "id": "T-048",
+            "data": {
+                "budget": 5000000,
+                "code": "T-048",
+                "institution": "Parliamentary Service Commission",
+                "lead": "Geoffery Mwanthi (Director)",
+                "lobbyStage": "",
+                "project": "Enterprise Resource Planning ERP Software",
+                "status": ""
+            }
+        },
+        {
+            "c": "tenders",
+            "id": "T-049",
+            "data": {
+                "budget": 5000000,
+                "code": "T-049",
+                "institution": "New Kenya Planters Co-operative Union",
+                "lead": "Tobias Wambua (Marketing Manager)",
+                "lobbyStage": "",
+                "project": "ERP Business Central Licenses - Subscription Right",
+                "status": ""
+            }
+        },
+        {
+            "c": "tenders",
+            "id": "T-050",
+            "data": {
+                "budget": 5000000,
+                "code": "T-050",
+                "institution": "Teachers Service Commission",
+                "lead": "Tobias Wambua (Marketing Manager)",
+                "lobbyStage": "",
+                "project": "Human Resources Software",
+                "status": ""
+            }
+        },
+        {
+            "c": "tenders",
+            "id": "T-051",
+            "data": {
+                "budget": 5000000,
+                "code": "T-051",
+                "institution": "Numerical Machining Complex",
+                "lead": "Tobias Wambua (Marketing Manager)",
+                "lobbyStage": "",
+                "project": "Document Management Software",
+                "status": ""
+            }
+        },
+        {
+            "c": "tenders",
+            "id": "T-052",
+            "data": {
+                "budget": 5000000,
+                "code": "T-052",
+                "institution": "Ruiru-Juja Water & Sewerage Company Ltd",
+                "lead": "Tobias Wambua (Marketing Manager)",
+                "lobbyStage": "",
+                "project": "Customer Relationship Management CRM Software",
+                "status": ""
+            }
+        },
+        {
+            "c": "tenders",
+            "id": "T-053",
+            "data": {
+                "budget": 5000000,
+                "code": "T-053",
+                "institution": "PPRA",
+                "lead": "Geoffery Mwanthi (Director)",
+                "lobbyStage": "",
+                "project": "EDMS",
+                "status": ""
+            }
+        },
+        {
+            "c": "tenders",
+            "id": "T-054",
+            "data": {
+                "budget": 4999999,
+                "code": "T-054",
+                "institution": "Machakos University",
+                "lead": "Tobias Wambua (Marketing Manager)",
+                "lobbyStage": "",
+                "project": "Enterprise Resource Planning ERP Software",
+                "status": ""
+            }
+        },
+        {
+            "c": "tenders",
+            "id": "T-055",
+            "data": {
+                "budget": 4850000,
+                "code": "T-055",
+                "institution": "NEMA",
+                "lead": "Tobias Wambua (Marketing Manager)",
+                "lobbyStage": "",
+                "project": "Audit software",
+                "status": ""
+            }
+        },
+        {
+            "c": "tenders",
+            "id": "T-056",
+            "data": {
+                "budget": 4500000,
+                "code": "T-056",
+                "institution": "4520 County Assembly of Laikipia",
+                "lead": "Tobias Wambua (Marketing Manager)",
+                "lobbyStage": "",
+                "project": "License Management Software",
+                "status": ""
+            }
+        },
+        {
+            "c": "tenders",
+            "id": "T-057",
+            "data": {
+                "budget": 4220100,
+                "code": "T-057",
+                "institution": "Retirement Benefits Authority",
+                "lead": "Tobias Wambua (Marketing Manager)",
+                "lobbyStage": "",
+                "project": "Office Suite Software",
+                "status": ""
+            }
+        },
+        {
+            "c": "tenders",
+            "id": "T-058",
+            "data": {
+                "budget": 4060000,
+                "code": "T-058",
+                "institution": "Kenya Accreditation Service",
+                "lead": "Tobias Wambua (Marketing Manager)",
+                "lobbyStage": "Meeting Held",
+                "project": "License Management Software",
+                "status": "In Progress"
+            }
+        },
+        {
+            "c": "tenders",
+            "id": "T-059",
+            "data": {
+                "budget": 4200000,
+                "code": "T-059",
+                "institution": "The Science for Africa Foundation (SFA Foundation)",
+                "lead": "",
+                "lobbyStage": "",
+                "project": "EDMS",
+                "status": ""
+            }
+        },
+        {
+            "c": "tenders",
+            "id": "T-060",
+            "data": {
+                "budget": 4000000,
+                "code": "T-060",
+                "institution": "TVET Curriculum Development, Assessment and Certification Council",
+                "lead": "",
+                "lobbyStage": "",
+                "project": "Application Server Software",
+                "status": ""
+            }
+        },
+        {
+            "c": "tenders",
+            "id": "T-061",
+            "data": {
+                "budget": 4000000,
+                "code": "T-061",
+                "institution": "Konza Technopolies Development Authority",
+                "lead": "",
+                "lobbyStage": "",
+                "project": "Enterprise Resource Planning ERP Software",
+                "status": ""
+            }
+        },
+        {
+            "c": "tenders",
+            "id": "T-062",
+            "data": {
+                "budget": 3933000,
+                "code": "T-062",
+                "institution": "Ollessos National Polytechnic",
+                "lead": "",
+                "lobbyStage": "",
+                "project": "Office Suite Software",
+                "status": ""
+            }
+        },
+        {
+            "c": "tenders",
+            "id": "T-063",
+            "data": {
+                "budget": 3855000,
+                "code": "T-063",
+                "institution": "Tea Board of Kenya",
+                "lead": "",
+                "lobbyStage": "",
+                "project": "Enterprise Resource Planning ERP Software",
+                "status": ""
+            }
+        },
+        {
+            "c": "tenders",
+            "id": "T-064",
+            "data": {
+                "budget": 3855000,
+                "code": "T-064",
+                "institution": "Tea Board of Kenya",
+                "lead": "",
+                "lobbyStage": "",
+                "project": "Enterprise Resource Planning ERP Software",
+                "status": ""
+            }
+        },
+        {
+            "c": "tenders",
+            "id": "T-065",
+            "data": {
+                "budget": 3500000,
+                "code": "T-065",
+                "institution": "Kasneb Foundation",
+                "lead": "Tobias Wambua (Marketing Manager)",
+                "lobbyStage": "",
+                "project": "Data Base Management System Software",
+                "status": ""
+            }
+        },
+        {
+            "c": "tenders",
+            "id": "T-066",
+            "data": {
+                "budget": 3500000,
+                "code": "T-066",
+                "institution": "Universities Fund",
+                "lead": "Tobias Wambua (Marketing Manager)",
+                "lobbyStage": "",
+                "project": "Enterprise Resource Planning ERP Software",
+                "status": ""
+            }
+        },
+        {
+            "c": "tenders",
+            "id": "T-067",
+            "data": {
+                "budget": 3500000,
+                "code": "T-067",
+                "institution": "Kenya Industrial Research and Development Institute",
+                "lead": "Tobias Wambua (Marketing Manager)",
+                "lobbyStage": "",
+                "project": "Document Management Software",
+                "status": ""
+            }
+        },
+        {
+            "c": "tenders",
+            "id": "T-068",
+            "data": {
+                "budget": 3500000,
+                "code": "T-068",
+                "institution": "Kenya Industrial Research and Development Institute",
+                "lead": "Tobias Wambua (Marketing Manager)",
+                "lobbyStage": "",
+                "project": "Filesystem software",
+                "status": ""
+            }
+        },
+        {
+            "c": "tenders",
+            "id": "T-069",
+            "data": {
+                "budget": 3000000,
+                "code": "T-069",
+                "institution": "Human Resource Management Professional Examination Board",
+                "lead": "Tobias Wambua (Marketing Manager)",
+                "lobbyStage": "",
+                "project": "Audit software",
+                "status": ""
+            }
+        },
+        {
+            "c": "tenders",
+            "id": "T-070",
+            "data": {
+                "budget": 3000000,
+                "code": "T-070",
+                "institution": "Co-operative University of Kenya",
+                "lead": "Tobias Wambua (Marketing Manager)",
+                "lobbyStage": "",
+                "project": "Enterprise Resource Planning ERP Software",
+                "status": ""
+            }
+        },
+        {
+            "c": "tenders",
+            "id": "T-071",
+            "data": {
+                "budget": 3000000,
+                "code": "T-071",
+                "institution": "Karatina University",
+                "lead": "Tobias Wambua (Marketing Manager)",
+                "lobbyStage": "",
+                "project": "Procedure Management Software",
+                "status": ""
+            }
+        },
+        {
+            "c": "tenders",
+            "id": "T-072",
+            "data": {
+                "budget": 3000000,
+                "code": "T-072",
+                "institution": "National Environment Trust Fund",
+                "lead": "Tobias Wambua (Marketing Manager)",
+                "lobbyStage": "",
+                "project": "Enterprise Resource Planning ERP Software",
+                "status": ""
+            }
+        },
+        {
+            "c": "tenders",
+            "id": "T-073",
+            "data": {
+                "budget": 3000000,
+                "code": "T-073",
+                "institution": "Chuka University",
+                "lead": "Tobias Wambua (Marketing Manager)",
+                "lobbyStage": "",
+                "project": "Computer Servers",
+                "status": ""
+            }
+        },
+        {
+            "c": "tenders",
+            "id": "T-074",
+            "data": {
+                "budget": 3000000,
+                "code": "T-074",
+                "institution": "National Bio-Safety Authority",
+                "lead": "Geoffery Mwanthi (Director)",
+                "lobbyStage": "",
+                "project": "Enterprise Resource Planning ERP Software",
+                "status": ""
+            }
+        },
+        {
+            "c": "tenders",
+            "id": "T-075",
+            "data": {
+                "budget": 3000000,
+                "code": "T-075",
+                "institution": "5322 Nairobi City County Assembly",
+                "lead": "Geoffery Mwanthi (Director)",
+                "lobbyStage": "",
+                "project": "Information Retrieval or Search Software",
+                "status": ""
+            }
+        },
+        {
+            "c": "tenders",
+            "id": "T-076",
+            "data": {
+                "budget": 3000000,
+                "code": "T-076",
+                "institution": "National Water Harvesting and Storage Authority",
+                "lead": "Tobias Wambua (Marketing Manager)",
+                "lobbyStage": "",
+                "project": "Office Suite Software",
+                "status": ""
+            }
+        },
+        {
+            "c": "tenders",
+            "id": "T-077",
+            "data": {
+                "budget": 3000000,
+                "code": "T-077",
+                "institution": "Garissa University",
+                "lead": "Tobias Wambua (Marketing Manager)",
+                "lobbyStage": "",
+                "project": "High End Computer Server",
+                "status": ""
+            }
+        },
+        {
+            "c": "tenders",
+            "id": "T-078",
+            "data": {
+                "budget": 2900000,
+                "code": "T-078",
+                "institution": "National Council for Law Reporting",
+                "lead": "Tobias Wambua (Marketing Manager)",
+                "lobbyStage": "",
+                "project": "Electronic Mail Software",
+                "status": ""
+            }
+        },
+        {
+            "c": "tenders",
+            "id": "T-079",
+            "data": {
+                "budget": 2900000,
+                "code": "T-079",
+                "institution": "Kenya Dairy Board",
+                "lead": "Tobias Wambua (Marketing Manager)",
+                "lobbyStage": "",
+                "project": "Microsoft 365 Exchange License Fee",
+                "status": ""
+            }
+        },
+        {
+            "c": "tenders",
+            "id": "T-080",
+            "data": {
+                "budget": 2800000,
+                "code": "T-080",
+                "institution": "National Commission for Science, Technology and Innovation",
+                "lead": "Tobias Wambua (Marketing Manager)",
+                "lobbyStage": "",
+                "project": "Enterprise Resource Planning ERP Software",
+                "status": ""
+            }
+        },
+        {
+            "c": "tenders",
+            "id": "T-081",
+            "data": {
+                "budget": 2540000,
+                "code": "T-081",
+                "institution": "Institute of Human Resource Management",
+                "lead": "",
+                "lobbyStage": "",
+                "project": "Document Management Software",
+                "status": ""
+            }
+        },
+        {
+            "c": "tenders",
+            "id": "T-082",
+            "data": {
+                "budget": 2500000,
+                "code": "T-082",
+                "institution": "Bomas of Kenya",
+                "lead": "Tobias Wambua (Marketing Manager)",
+                "lobbyStage": "",
+                "project": "Enterprise Resource Planning ERP Software",
+                "status": ""
+            }
+        },
+        {
+            "c": "tenders",
+            "id": "T-083",
+            "data": {
+                "budget": 2500000,
+                "code": "T-083",
+                "institution": "National Drought Management Authority",
+                "lead": "Tobias Wambua (Marketing Manager)",
+                "lobbyStage": "",
+                "project": "Audit Software",
+                "status": ""
+            }
+        },
+        {
+            "c": "tenders",
+            "id": "T-084",
+            "data": {
+                "budget": 2500000,
+                "code": "T-084",
+                "institution": "Office of the Data Protection Commissioner",
+                "lead": "Tobias Wambua (Marketing Manager)",
+                "lobbyStage": "",
+                "project": "Business Intelligence and Data Analysis Software",
+                "status": ""
+            }
+        },
+        {
+            "c": "tenders",
+            "id": "T-085",
+            "data": {
+                "budget": 2400000,
+                "code": "T-085",
+                "institution": "Ugunja Technical and Vocational College",
+                "lead": "Tobias Wambua (Marketing Manager)",
+                "lobbyStage": "",
+                "project": "Project Management Software",
+                "status": ""
+            }
+        },
+        {
+            "c": "tenders",
+            "id": "T-086",
+            "data": {
+                "budget": 2400000,
+                "code": "T-086",
+                "institution": "Women Enterprise Fund",
+                "lead": "",
+                "lobbyStage": "",
+                "project": "Office Suite Software",
+                "status": ""
+            }
+        },
+        {
+            "c": "tenders",
+            "id": "T-087",
+            "data": {
+                "budget": 2350000,
+                "code": "T-087",
+                "institution": "Rift Valley Technical Training Institute",
+                "lead": "",
+                "lobbyStage": "",
+                "project": "Inventory Management Software",
+                "status": ""
+            }
+        },
+        {
+            "c": "tenders",
+            "id": "T-088",
+            "data": {
+                "budget": 2255271,
+                "code": "T-088",
+                "institution": "Commission on Revenue Allocation",
+                "lead": "",
+                "lobbyStage": "",
+                "project": "Enterprise Resource Planning ERP Software",
+                "status": ""
+            }
+        },
+        {
+            "c": "tenders",
+            "id": "T-089",
+            "data": {
+                "budget": 2250000,
+                "code": "T-089",
+                "institution": "Kenya Roads Board",
+                "lead": "",
+                "lobbyStage": "",
+                "project": "Business Process ERP (Enterprise Resource Planning)",
+                "status": ""
+            }
+        },
+        {
+            "c": "tenders",
+            "id": "T-090",
+            "data": {
+                "budget": 2150000,
+                "code": "T-090",
+                "institution": "4772 Bomet - County Assembly PE",
+                "lead": "",
+                "lobbyStage": "",
+                "project": "Cloud-Based Management Software",
+                "status": ""
+            }
+        },
+        {
+            "c": "tenders",
+            "id": "T-091",
+            "data": {
+                "budget": 2000000,
+                "code": "T-091",
+                "institution": "Veterinary Medicines Directorate Council",
+                "lead": "",
+                "lobbyStage": "",
+                "project": "Electronic Mail Software",
+                "status": ""
+            }
+        },
+        {
+            "c": "tenders",
+            "id": "T-092",
+            "data": {
+                "budget": 2000000,
+                "code": "T-092",
+                "institution": "National Council for Persons with Disabilities",
+                "lead": "",
+                "lobbyStage": "",
+                "project": "Enterprise Application Integration Software",
+                "status": ""
+            }
+        },
+        {
+            "c": "tenders",
+            "id": "T-093",
+            "data": {
+                "budget": 2000000,
+                "code": "T-093",
+                "institution": "Public Benefit Organizations Regulatory Authority",
+                "lead": "",
+                "lobbyStage": "",
+                "project": "Operating System Software",
+                "status": ""
+            }
+        },
+        {
+            "c": "tenders",
+            "id": "T-094",
+            "data": {
+                "budget": 2000000,
+                "code": "T-094",
+                "institution": "Rongo University",
+                "lead": "",
+                "lobbyStage": "",
+                "project": "Human Resources Software",
+                "status": ""
+            }
+        },
+        {
+            "c": "tenders",
+            "id": "T-095",
+            "data": {
+                "budget": 2000000,
+                "code": "T-095",
+                "institution": "National Authority for Campaign Against Alcohol & Drug Abuse",
+                "lead": "",
+                "lobbyStage": "",
+                "project": "Audit System Software",
+                "status": ""
+            }
+        },
+        {
+            "c": "tenders",
+            "id": "T-096",
+            "data": {
+                "budget": 2000000,
+                "code": "T-096",
+                "institution": "NEMA",
+                "lead": "",
+                "lobbyStage": "",
+                "project": "BREP",
+                "status": ""
+            }
+        },
+        {
+            "c": "tenders",
+            "id": "T-097",
+            "data": {
+                "budget": 1980000,
+                "code": "T-097",
+                "institution": "Hydrologists Registration Board",
+                "lead": "",
+                "lobbyStage": "",
+                "project": "Enterprise Resource Planning ERP Software",
+                "status": ""
+            }
+        },
+        {
+            "c": "tenders",
+            "id": "T-098",
+            "data": {
+                "budget": 1820000,
+                "code": "T-098",
+                "institution": "School Equipment Production Unit",
+                "lead": "",
+                "lobbyStage": "",
+                "project": "Enterprise System Management Software",
+                "status": ""
+            }
+        },
+        {
+            "c": "tenders",
+            "id": "T-099",
+            "data": {
+                "budget": 1800000,
+                "code": "T-099",
+                "institution": "Kenya Institute of Primate Research",
+                "lead": "",
+                "lobbyStage": "",
+                "project": "Business Process ERP (Enterprise Resource Planning)",
+                "status": ""
+            }
+        },
+        {
+            "c": "tenders",
+            "id": "T-100",
+            "data": {
+                "budget": 1800000,
+                "code": "T-100",
+                "institution": "Water Services Regulatory Board",
+                "lead": "",
+                "lobbyStage": "",
+                "project": "Office Suite Software",
+                "status": ""
+            }
+        },
+        {
+            "c": "tenders",
+            "id": "T-101",
+            "data": {
+                "budget": 1520000,
+                "code": "T-101",
+                "institution": "State Department for Diaspora Affairs",
+                "lead": "",
+                "lobbyStage": "",
+                "project": "User Support, Hosting, Maintenance, Enhancement and Upgrade of Diaspora Portal (DIIMS)",
+                "status": ""
+            }
+        },
+        {
+            "c": "tenders",
+            "id": "T-102",
+            "data": {
+                "budget": 1500000,
+                "code": "T-102",
+                "institution": "Human Resource Management Professional Examination Board",
+                "lead": "",
+                "lobbyStage": "",
+                "project": "Enterprise Resource Planning Software",
+                "status": ""
+            }
+        },
+        {
+            "c": "tenders",
+            "id": "T-103",
+            "data": {
+                "budget": 1500000,
+                "code": "T-103",
+                "institution": "4427 Nandi - Administration Public Service and ICT",
+                "lead": "",
+                "lobbyStage": "",
+                "project": "RFQ - Office suite software",
+                "status": ""
+            }
+        },
+        {
+            "c": "tenders",
+            "id": "T-104",
+            "data": {
+                "budget": 1500000,
+                "code": "T-104",
+                "institution": "National Cancer Institute of Kenya",
+                "lead": "",
+                "lobbyStage": "",
+                "project": "Microsoft 365 Licences",
+                "status": ""
+            }
+        },
+        {
+            "c": "tenders",
+            "id": "T-105",
+            "data": {
+                "budget": 1500000,
+                "code": "T-105",
+                "institution": "4163 West Pokot - Roads, Public Works and Transport",
+                "lead": "",
+                "lobbyStage": "",
+                "project": "Inventory Management Software",
+                "status": ""
+            }
+        },
+        {
+            "c": "tenders",
+            "id": "T-106",
+            "data": {
+                "budget": 1500000,
+                "code": "T-106",
+                "institution": "National Syndemic Diseases Control Council",
+                "lead": "",
+                "lobbyStage": "",
+                "project": "Enterprise Resource Management System (ERP)",
+                "status": ""
+            }
+        },
+        {
+            "c": "tenders",
+            "id": "T-107",
+            "data": {
+                "budget": 1500000,
+                "code": "T-107",
+                "institution": "4427 Nandi - Administration Public Service and ICT",
+                "lead": "",
+                "lobbyStage": "",
+                "project": "Office Suite Software",
+                "status": ""
+            }
+        },
+        {
+            "c": "tenders",
+            "id": "T-108",
+            "data": {
+                "budget": 1496396,
+                "code": "T-108",
+                "institution": "Nairobi Centre for International Arbitration",
+                "lead": "",
+                "lobbyStage": "",
+                "project": "Business Process ERP (Enterprise Resource Planning)",
+                "status": ""
+            }
+        },
+        {
+            "c": "tenders",
+            "id": "T-109",
+            "data": {
+                "budget": 1400000,
+                "code": "T-109",
+                "institution": "National Research Fund",
+                "lead": "",
+                "lobbyStage": "",
+                "project": "Microsoft 365 Subscription",
+                "status": ""
+            }
+        },
+        {
+            "c": "tenders",
+            "id": "T-110",
+            "data": {
+                "budget": 1200000,
+                "code": "T-110",
+                "institution": "State Department for Internal Security and National Administration",
+                "lead": "",
+                "lobbyStage": "",
+                "project": "Office Suite Software",
+                "status": ""
+            }
+        },
+        {
+            "c": "tenders",
+            "id": "T-111",
+            "data": {
+                "budget": 1000000,
+                "code": "T-111",
+                "institution": "State Department for Lands and Physical Planning",
+                "lead": "",
+                "lobbyStage": "",
+                "project": "Enterprise System Management Software",
+                "status": ""
+            }
+        },
+        {
+            "c": "tenders",
+            "id": "T-112",
+            "data": {
+                "budget": 1000000,
+                "code": "T-112",
+                "institution": "Matili Technical Training Institute",
+                "lead": "",
+                "lobbyStage": "",
+                "project": "Inventory Management Software",
+                "status": ""
+            }
+        },
+        {
+            "c": "tenders",
+            "id": "T-113",
+            "data": {
+                "budget": 1000000,
+                "code": "T-113",
+                "institution": "Unclaimed Financial Assets Authority",
+                "lead": "",
+                "lobbyStage": "",
+                "project": "Document Management Software",
+                "status": ""
+            }
+        },
+        {
+            "c": "tenders",
+            "id": "T-114",
+            "data": {
+                "budget": 1000000,
+                "code": "T-114",
+                "institution": "State Department for Industry",
+                "lead": "",
+                "lobbyStage": "",
+                "project": "Web Platform Development Software",
+                "status": ""
+            }
+        },
+        {
+            "c": "tenders",
+            "id": "T-115",
+            "data": {
+                "budget": 849900,
+                "code": "T-115",
+                "institution": "4919 County Assembly of Bungoma",
+                "lead": "",
+                "lobbyStage": "",
+                "project": "Risk Management Data and Analysis Software",
+                "status": ""
+            }
+        },
+        {
+            "c": "tenders",
+            "id": "T-116",
+            "data": {
+                "budget": 768000,
+                "code": "T-116",
+                "institution": "4061 County Assembly of Kiambu",
+                "lead": "",
+                "lobbyStage": "",
+                "project": "Office Suite Software",
+                "status": ""
+            }
+        },
+        {
+            "c": "tenders",
+            "id": "T-117",
+            "data": {
+                "budget": 750000,
+                "code": "T-117",
+                "institution": "Northern Water Works Development Agency",
+                "lead": "",
+                "lobbyStage": "",
+                "project": "Microsoft 365 Business Standard",
+                "status": ""
+            }
+        },
+        {
+            "c": "tenders",
+            "id": "T-118",
+            "data": {
+                "budget": 700000,
+                "code": "T-118",
+                "institution": "Public Service Commission",
+                "lead": "",
+                "lobbyStage": "",
+                "project": "Document Management Software",
+                "status": ""
+            }
+        },
+        {
+            "c": "tenders",
+            "id": "T-119",
+            "data": {
+                "budget": 700000,
+                "code": "T-119",
+                "institution": "Laikipia University",
+                "lead": "",
+                "lobbyStage": "",
+                "project": "Library Software",
+                "status": ""
+            }
+        },
+        {
+            "c": "tenders",
+            "id": "T-120",
+            "data": {
+                "budget": 650000,
+                "code": "T-120",
+                "institution": "Kenya Film Commission",
+                "lead": "",
+                "lobbyStage": "",
+                "project": "Enterprise Resource Planning ERP Software",
+                "status": ""
+            }
+        },
+        {
+            "c": "tenders",
+            "id": "T-121",
+            "data": {
+                "budget": 595000,
+                "code": "T-121",
+                "institution": "Kenya Film Commission",
+                "lead": "",
+                "lobbyStage": "",
+                "project": "KOHA",
+                "status": ""
+            }
+        },
+        {
+            "c": "tenders",
+            "id": "T-122",
+            "data": {
+                "budget": 500000,
+                "code": "T-122",
+                "institution": "National Construction Authority",
+                "lead": "",
+                "lobbyStage": "",
+                "project": "Document Management Software",
+                "status": ""
+            }
+        },
+        {
+            "c": "tenders",
+            "id": "T-123",
+            "data": {
+                "budget": 500000,
+                "code": "T-123",
+                "institution": "Technical and Vocational Education and Training Authority",
+                "lead": "",
+                "lobbyStage": "",
+                "project": "Enterprise Application Integration Software",
+                "status": ""
+            }
+        },
+        {
+            "c": "tenders",
+            "id": "T-124",
+            "data": {
+                "budget": 500000,
+                "code": "T-124",
+                "institution": "Sports Kenya",
+                "lead": "",
+                "lobbyStage": "",
+                "project": "Office Suite Software",
+                "status": ""
+            }
+        },
+        {
+            "c": "tenders",
+            "id": "T-125",
+            "data": {
+                "budget": 500000,
+                "code": "T-125",
+                "institution": "State Department for Higher Education",
+                "lead": "",
+                "lobbyStage": "",
+                "project": "Office Suite Software",
+                "status": ""
+            }
+        },
+        {
+            "c": "tenders",
+            "id": "T-126",
+            "data": {
+                "budget": 500000,
+                "code": "T-126",
+                "institution": "Media Council of Kenya",
+                "lead": "",
+                "lobbyStage": "",
+                "project": "Enterprise Resource Planning ERP Software",
+                "status": ""
+            }
+        },
+        {
+            "c": "tenders",
+            "id": "T-127",
+            "data": {
+                "budget": 475000,
+                "code": "T-127",
+                "institution": "University of Embu",
+                "lead": "",
+                "lobbyStage": "",
+                "project": "High End Computer Server",
+                "status": ""
+            }
+        },
+        {
+            "c": "tenders",
+            "id": "T-128",
+            "data": {
+                "budget": 360000,
+                "code": "T-128",
+                "institution": "National Museums of Kenya",
+                "lead": "",
+                "lobbyStage": "",
+                "project": "Office Suite Software",
+                "status": ""
+            }
+        },
+        {
+            "c": "tenders",
+            "id": "T-129",
+            "data": {
+                "budget": 225000,
+                "code": "T-129",
+                "institution": "Policy Holders Compensation Fund",
+                "lead": "",
+                "lobbyStage": "",
+                "project": "Document Management Software",
+                "status": ""
+            }
+        },
+        {
+            "c": "tenders",
+            "id": "T-130",
+            "data": {
+                "budget": 200000,
+                "code": "T-130",
+                "institution": "Lake Victoria South Water Works Development Agency",
+                "lead": "",
+                "lobbyStage": "",
+                "project": "Application Server Software",
+                "status": ""
+            }
+        },
+        {
+            "c": "tenders",
+            "id": "T-131",
+            "data": {
+                "budget": 200000,
+                "code": "T-131",
+                "institution": "Council for Legal Education",
+                "lead": "",
+                "lobbyStage": "",
+                "project": "Enterprise Resource Planning ERP Software",
+                "status": ""
+            }
+        },
+        {
+            "c": "tenders",
+            "id": "T-132",
+            "data": {
+                "budget": 200000,
+                "code": "T-132",
+                "institution": "Presidents Award - Kenya",
+                "lead": "",
+                "lobbyStage": "",
+                "project": "eTIMS Integration to ERP System",
+                "status": ""
+            }
+        },
+        {
+            "c": "tenders",
+            "id": "T-133",
+            "data": {
+                "budget": 180000,
+                "code": "T-133",
+                "institution": "Pest Control Products Board",
+                "lead": "",
+                "lobbyStage": "",
+                "project": "License Management Software",
+                "status": ""
+            }
+        },
+        {
+            "c": "tenders",
+            "id": "T-134",
+            "data": {
+                "budget": 160000,
+                "code": "T-134",
+                "institution": "State Department for Gender Affairs & Affirmative Action",
+                "lead": "",
+                "lobbyStage": "",
+                "project": "Communications Server Software",
+                "status": ""
+            }
+        },
+        {
+            "c": "tenders",
+            "id": "T-135",
+            "data": {
+                "budget": 150000,
+                "code": "T-135",
+                "institution": "Moi Teaching and Referral Hospital",
+                "lead": "",
+                "lobbyStage": "",
+                "project": "Application Server Software",
+                "status": ""
+            }
+        },
+        {
+            "c": "tenders",
+            "id": "T-136",
+            "data": {
+                "budget": 100000,
+                "code": "T-136",
+                "institution": "State Department for Trade",
+                "lead": "",
+                "lobbyStage": "",
+                "project": "Microsoft Office 2010 Professional Licensing",
+                "status": ""
+            }
+        },
+        {
+            "c": "tenders",
+            "id": "T-137",
+            "data": {
+                "budget": 100000,
+                "code": "T-137",
+                "institution": "Lake Victoria North Water Works Development Agency",
+                "lead": "",
+                "lobbyStage": "",
+                "project": "Procurement of Microsoft Windows Server 2022 Standard Edition",
+                "status": ""
+            }
+        },
+        {
+            "c": "tenders",
+            "id": "T-138",
+            "data": {
+                "budget": 100000,
+                "code": "T-138",
+                "institution": "4811 County Assembly of Kakamega",
+                "lead": "",
+                "lobbyStage": "",
+                "project": "Virus Protection Software or Firewall",
+                "status": ""
+            }
+        },
+        {
+            "c": "tenders",
+            "id": "T-139",
+            "data": {
+                "budget": 100000,
+                "code": "T-139",
+                "institution": "State Department for Aviation and Aerospace Development",
+                "lead": "",
+                "lobbyStage": "",
+                "project": "Data Base Management System Software",
+                "status": ""
+            }
+        },
+        {
+            "c": "tenders",
+            "id": "T-140",
+            "data": {
+                "budget": 93000,
+                "code": "T-140",
+                "institution": "Office of the Prime Cabinet Secretary",
+                "lead": "",
+                "lobbyStage": "",
+                "project": "Virus Protection Software or Firewall",
+                "status": ""
+            }
+        },
+        {
+            "c": "tenders",
+            "id": "T-141",
+            "data": {
+                "budget": 80000,
+                "code": "T-141",
+                "institution": "National Gender and Equality Commission",
+                "lead": "",
+                "lobbyStage": "",
+                "project": "Human Resources Software",
+                "status": ""
+            }
+        },
+        {
+            "c": "tenders",
+            "id": "T-142",
+            "data": {
+                "budget": 61000,
+                "code": "T-142",
+                "institution": "State Department for Parliamentary Affairs",
+                "lead": "",
+                "lobbyStage": "",
+                "project": "Microsoft Office 2010 Professional Licensing",
+                "status": ""
+            }
+        },
+        {
+            "c": "tenders",
+            "id": "T-143",
+            "data": {
+                "budget": 24000,
+                "code": "T-143",
+                "institution": "State Department for Science, Research and Innovation",
+                "lead": "",
+                "lobbyStage": "",
+                "project": "Procurement Software",
+                "status": ""
+            }
+        },
+        {
+            "c": "tenders",
+            "id": "T-144",
+            "data": {
+                "budget": 16775,
+                "code": "T-144",
+                "institution": "State Department for Broadcasting and Telecommunications",
+                "lead": "",
+                "lobbyStage": "",
+                "project": "Customer Relationship Management CRM Software",
+                "status": ""
+            }
+        },
+        {
+            "c": "tenders",
+            "id": "T-145",
+            "data": {
+                "budget": 486,
+                "code": "T-145",
+                "institution": "Kibabii University",
+                "lead": "",
+                "lobbyStage": "",
+                "project": "Enterprise System Management Software",
+                "status": ""
+            }
+        },
+        {
+            "c": "tenders",
+            "id": "T-146",
+            "data": {
+                "budget": 0,
+                "code": "T-146",
+                "institution": "National Police Service Commission",
+                "lead": "",
+                "lobbyStage": "",
+                "project": "ERP",
+                "status": ""
+            }
+        },
+        {
+            "c": "tenders",
+            "id": "T-147",
+            "data": {
+                "budget": 25000000,
+                "code": "T-147",
+                "institution": "Kenya Meat Commission",
+                "lead": "",
+                "lobbyStage": "Proposal / EOI Submitted",
+                "project": "ERP",
+                "status": ""
+            }
+        },
+        {
+            "c": "tenders",
+            "id": "T-148",
+            "data": {
+                "budget": 0,
+                "code": "T-148",
+                "institution": "Public Service Pensions Fund (PSPF) - Eswatini",
+                "lead": "",
+                "lobbyStage": "",
+                "project": "Pension system",
+                "status": ""
+            }
+        },
+        {
+            "c": "tenders",
+            "id": "T-149",
+            "data": {
+                "budget": 7200000,
+                "code": "T-149",
+                "institution": "Teachers Service Commission",
+                "lead": "Tobias Wambua (Marketing Manager)",
+                "lobbyStage": "Proposal / EOI Submitted",
+                "project": "TPAD Online Systems",
+                "status": "In Progress"
+            }
+        },
+        {
+            "c": "tenders",
+            "id": "T-150",
+            "data": {
+                "budget": 6298800,
+                "code": "T-150",
+                "institution": "GROOTS Kenya Association",
+                "lead": "",
+                "lobbyStage": "",
+                "project": "ERP",
+                "status": ""
+            }
+        },
+        {
+            "c": "tenders",
+            "id": "T-151",
+            "data": {
+                "budget": 14480209,
+                "code": "T-151",
+                "institution": "Gambling Regulatory Authority",
+                "lead": "Joint / Team Effort",
+                "lobbyStage": "Proposal / EOI Submitted",
+                "project": "ERP",
+                "status": "In Progress"
+            }
+        },
+        {
+            "c": "tenders",
+            "id": "T-152",
+            "data": {
+                "budget": 0,
+                "code": "T-152",
+                "institution": "BOMAS of Kenya",
+                "lead": "Tobias Wambua (Marketing Manager)",
+                "lobbyStage": "Initial Contact Made",
+                "project": "ERP",
+                "status": "In Progress"
+            }
+        },
+        {
+            "c": "tenders",
+            "id": "T-153",
+            "data": {
+                "budget": 0,
+                "code": "T-153",
+                "institution": "KASNEB Foundation",
+                "lead": "Tobias Wambua (Marketing Manager)",
+                "lobbyStage": "Initial Contact Made",
+                "project": "ERP",
+                "status": "In Progress"
+            }
+        },
+        {
+            "c": "tenders",
+            "id": "T-154",
+            "data": {
+                "budget": 0,
+                "code": "T-154",
+                "institution": "Malawi Communications Regulatory Authority",
+                "lead": "",
+                "lobbyStage": "",
+                "project": "CMS",
+                "status": ""
+            }
+        },
+        {
+            "c": "tenders",
+            "id": "T-155",
+            "data": {
+                "budget": 39000000,
+                "code": "T-155",
+                "institution": "Maseno University",
+                "lead": "",
+                "lobbyStage": "",
+                "project": "ERP Upgrade",
+                "status": ""
+            }
+        },
+        {
+            "c": "tenders",
+            "id": "T-156",
+            "data": {
+                "budget": 200000000,
+                "code": "T-156",
+                "institution": "IEBC",
+                "lead": "",
+                "lobbyStage": "",
+                "project": "Candidate Registration System",
+                "status": ""
+            }
+        },
+        {
+            "c": "tenders",
+            "id": "T-157",
+            "data": {
+                "budget": 4200000,
+                "code": "T-157",
+                "institution": "Science for Africa Foundation (SFA Foundation)",
+                "lead": "",
+                "lobbyStage": "",
+                "project": "SharePoint",
+                "status": ""
+            }
+        },
+        {
+            "c": "tenders",
+            "id": "T-158",
+            "data": {
+                "budget": 5935891,
+                "code": "T-158",
+                "institution": "Kenya Space Agency",
+                "lead": "",
+                "lobbyStage": "Follow-Up In Progress",
+                "project": "Audit System",
+                "status": ""
+            }
+        },
+        {
+            "c": "tenders",
+            "id": "T-159",
+            "data": {
+                "budget": 0,
+                "code": "T-159",
+                "institution": "Malawi Judiciary",
+                "lead": "Tobias Wambua (Marketing Manager)",
+                "lobbyStage": "Initial Contact Made",
+                "project": "Case Management System",
+                "status": "In Progress"
+            }
+        },
+        {
+            "c": "tenders",
+            "id": "T-160",
+            "data": {
+                "budget": 2500000,
+                "code": "T-160",
+                "institution": "Competition Authority Of Kenya",
+                "lead": "",
+                "lobbyStage": "",
+                "project": "ERP Support (BC)",
+                "status": ""
+            }
+        },
+        {
+            "c": "tenders",
+            "id": "T-161",
+            "data": {
+                "budget": 10000000,
+                "code": "T-161",
+                "institution": "Tom Mboya University",
+                "lead": "",
+                "lobbyStage": "Proposal / EOI Submitted",
+                "project": "EDMS",
+                "status": "In Progress"
+            }
+        },
+        {
+            "c": "tenders",
+            "id": "T-162",
+            "data": {
+                "budget": 24000000.25,
+                "code": "T-162",
+                "institution": "TACHASIS WATER AND SANITATION COMPANY",
+                "lead": "",
+                "lobbyStage": "",
+                "project": "ERP",
+                "status": ""
+            }
+        },
+        {
+            "c": "tenders",
+            "id": "T-163",
+            "data": {
+                "budget": 8400000,
+                "code": "T-163",
+                "institution": "Kenya Agricultural & Livestock Research Organization",
+                "lead": "",
+                "lobbyStage": "",
+                "project": "Custom Solution",
+                "status": ""
+            }
+        },
+        {
+            "c": "tenders",
+            "id": "T-164",
+            "data": {
+                "budget": 0,
+                "code": "T-164",
+                "institution": "LAPFUND",
+                "lead": "",
+                "lobbyStage": "",
+                "project": "EOI- EDMS",
+                "status": ""
+            }
+        },
+        {
+            "c": "tenders",
+            "id": "T-165",
+            "data": {
+                "budget": 0,
+                "code": "T-165",
+                "institution": "LAPFUND",
+                "lead": "",
+                "lobbyStage": "",
+                "project": "EOI -ERP & CRM",
+                "status": ""
+            }
+        },
+        {
+            "c": "tenders",
+            "id": "T-166",
+            "data": {
+                "budget": 0,
+                "code": "T-166",
+                "institution": "East African Community Competition Authority",
+                "lead": "",
+                "lobbyStage": "",
+                "project": "EOI - Electronic Filing and Case Management System",
+                "status": ""
+            }
+        },
+        {
+            "c": "tenders",
+            "id": "T-167",
+            "data": {
+                "budget": 0,
+                "code": "T-167",
+                "institution": "AB RWANDA PLC",
+                "lead": "",
+                "lobbyStage": "",
+                "project": "HRMS",
+                "status": ""
+            }
+        }
+    ]
+}

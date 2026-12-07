@@ -1,0 +1,13 @@
+{
+    "name": "greencom/control-centre",
+    "description": "Green Com Marketing & Bids Control Centre - server dependencies (only needed for the optional AI features)",
+    "type": "project",
+    "require": {
+        "php": ">=8.1",
+        "anthropic-ai/sdk": "^1.17",
+        "guzzlehttp/guzzle": "^7"
+    },
+    "config": {
+        "optimize-autoloader": true
+    }
+}
